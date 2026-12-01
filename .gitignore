@@ -1,0 +1,6 @@
+.env
+.DS_Store
+# Videos de salones reales: no se versionan (privacidad).
+*.mp4
+*.mov
+*.webm
