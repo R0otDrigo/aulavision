@@ -1,0 +1,884 @@
+{
+  "title": "AulaVisionContracts",
+  "type": "object",
+  "$defs": {
+    "AnalysisConfig": {
+      "additionalProperties": false,
+      "properties": {
+        "grid_resolution": {
+          "default": 0.1,
+          "maximum": 2,
+          "minimum": 0.02,
+          "title": "Grid Resolution",
+          "type": "number"
+        },
+        "target_height": {
+          "default": 0.75,
+          "minimum": 0,
+          "title": "Target Height",
+          "type": "number"
+        },
+        "visible_threshold": {
+          "default": 0.5,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Visible Threshold",
+          "type": "number"
+        }
+      },
+      "title": "AnalysisConfig",
+      "type": "object"
+    },
+    "AnalysisResult": {
+      "properties": {
+        "visibility_grid": {
+          "$ref": "#/$defs/VisibilityGrid"
+        },
+        "blind_zones": {
+          "items": {
+            "$ref": "#/$defs/BlindZone"
+          },
+          "title": "Blind Zones",
+          "type": "array"
+        },
+        "per_student": {
+          "items": {
+            "$ref": "#/$defs/StudentVisibility"
+          },
+          "title": "Per Student",
+          "type": "array"
+        },
+        "occluders_ranking": {
+          "items": {
+            "$ref": "#/$defs/Occluder"
+          },
+          "title": "Occluders Ranking",
+          "type": "array"
+        },
+        "summary": {
+          "$ref": "#/$defs/Summary"
+        }
+      },
+      "required": [
+        "visibility_grid",
+        "blind_zones",
+        "per_student",
+        "occluders_ranking",
+        "summary"
+      ],
+      "title": "AnalysisResult",
+      "type": "object"
+    },
+    "BlindZone": {
+      "properties": {
+        "exterior": {
+          "items": {
+            "maxItems": 2,
+            "minItems": 2,
+            "type": "array",
+            "items": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              }
+            ]
+          },
+          "title": "Exterior",
+          "type": "array"
+        },
+        "holes": {
+          "default": [],
+          "items": {
+            "items": {
+              "maxItems": 2,
+              "minItems": 2,
+              "type": "array",
+              "items": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "type": "array"
+          },
+          "title": "Holes",
+          "type": "array"
+        },
+        "area_m2": {
+          "title": "Area M2",
+          "type": "number"
+        }
+      },
+      "required": [
+        "exterior",
+        "area_m2"
+      ],
+      "title": "BlindZone",
+      "type": "object"
+    },
+    "Change": {
+      "properties": {
+        "kind": {
+          "enum": [
+            "move_observer",
+            "add_observer",
+            "move_teacher_desk",
+            "raise_platform"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "target_id": {
+          "title": "Target Id",
+          "type": "string"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "target_id",
+        "description"
+      ],
+      "title": "Change",
+      "type": "object"
+    },
+    "LayoutParams": {
+      "properties": {
+        "name": {
+          "default": "Salón desde video",
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "width": {
+          "default": 7.0,
+          "description": "ancho (pared de la pizarra), m",
+          "maximum": 30,
+          "minimum": 2,
+          "title": "Width",
+          "type": "number"
+        },
+        "length": {
+          "default": 8.0,
+          "description": "largo (frente → fondo), m",
+          "maximum": 30,
+          "minimum": 2,
+          "title": "Length",
+          "type": "number"
+        },
+        "rows": {
+          "default": 5,
+          "maximum": 20,
+          "minimum": 1,
+          "title": "Rows",
+          "type": "integer"
+        },
+        "columns": {
+          "default": 3,
+          "description": "columnas de mesas",
+          "maximum": 10,
+          "minimum": 1,
+          "title": "Columns",
+          "type": "integer"
+        },
+        "seats_per_desk": {
+          "default": 2,
+          "enum": [
+            1,
+            2
+          ],
+          "title": "Seats Per Desk",
+          "type": "integer"
+        },
+        "desk_depth": {
+          "default": 0.5,
+          "maximum": 1.0,
+          "minimum": 0.3,
+          "title": "Desk Depth",
+          "type": "number"
+        },
+        "row_pitch": {
+          "default": 1.0,
+          "description": "de una fila a la siguiente",
+          "maximum": 2.5,
+          "minimum": 0.8,
+          "title": "Row Pitch",
+          "type": "number"
+        },
+        "front_gap": {
+          "default": 1.8,
+          "description": "pizarra → primera fila",
+          "maximum": 6,
+          "minimum": 0.5,
+          "title": "Front Gap",
+          "type": "number"
+        },
+        "teacher_desk": {
+          "default": "left",
+          "enum": [
+            "left",
+            "right",
+            "center",
+            "none"
+          ],
+          "title": "Teacher Desk",
+          "type": "string"
+        },
+        "door": {
+          "default": "front_right",
+          "enum": [
+            "front_left",
+            "front_right",
+            "back_left",
+            "back_right",
+            "none"
+          ],
+          "title": "Door",
+          "type": "string"
+        },
+        "fill_students": {
+          "default": true,
+          "title": "Fill Students",
+          "type": "boolean"
+        }
+      },
+      "title": "LayoutParams",
+      "type": "object"
+    },
+    "Observer": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "position": {
+          "maxItems": 2,
+          "minItems": 2,
+          "title": "Position",
+          "type": "array",
+          "items": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ]
+        },
+        "eye_height": {
+          "default": 1.65,
+          "exclusiveMinimum": 0,
+          "title": "Eye Height",
+          "type": "number"
+        },
+        "facing_deg": {
+          "default": 90.0,
+          "title": "Facing Deg",
+          "type": "number"
+        },
+        "fov_deg": {
+          "default": 120.0,
+          "exclusiveMinimum": 0,
+          "maximum": 360,
+          "title": "Fov Deg",
+          "type": "number"
+        },
+        "max_distance": {
+          "default": 15.0,
+          "exclusiveMinimum": 0,
+          "title": "Max Distance",
+          "type": "number"
+        },
+        "time_weight": {
+          "default": 1.0,
+          "minimum": 0,
+          "title": "Time Weight",
+          "type": "number"
+        }
+      },
+      "required": [
+        "id",
+        "position"
+      ],
+      "title": "Observer",
+      "type": "object"
+    },
+    "Occluder": {
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "person",
+            "object"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "blind_area_m2": {
+          "title": "Blind Area M2",
+          "type": "number"
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "blind_area_m2"
+      ],
+      "title": "Occluder",
+      "type": "object"
+    },
+    "OptimizeResult": {
+      "properties": {
+        "baseline": {
+          "$ref": "#/$defs/Summary"
+        },
+        "variants": {
+          "items": {
+            "$ref": "#/$defs/Variant"
+          },
+          "title": "Variants",
+          "type": "array"
+        },
+        "evaluated": {
+          "title": "Evaluated",
+          "type": "integer"
+        },
+        "compute_ms": {
+          "title": "Compute Ms",
+          "type": "number"
+        }
+      },
+      "required": [
+        "baseline",
+        "variants",
+        "evaluated",
+        "compute_ms"
+      ],
+      "title": "OptimizeResult",
+      "type": "object"
+    },
+    "Person": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "role": {
+          "default": "student",
+          "enum": [
+            "student",
+            "teacher"
+          ],
+          "title": "Role",
+          "type": "string"
+        },
+        "position": {
+          "maxItems": 2,
+          "minItems": 2,
+          "title": "Position",
+          "type": "array",
+          "items": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ]
+        },
+        "seat_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Seat Id"
+        },
+        "posture": {
+          "default": "seated",
+          "enum": [
+            "seated",
+            "standing"
+          ],
+          "title": "Posture",
+          "type": "string"
+        },
+        "radius": {
+          "default": 0.23,
+          "exclusiveMinimum": 0,
+          "title": "Radius",
+          "type": "number"
+        },
+        "height": {
+          "default": 1.25,
+          "exclusiveMinimum": 0,
+          "title": "Height",
+          "type": "number"
+        }
+      },
+      "required": [
+        "id",
+        "position"
+      ],
+      "title": "Person",
+      "type": "object"
+    },
+    "Recommendation": {
+      "properties": {
+        "kind": {
+          "enum": [
+            "summary",
+            "observer",
+            "student_at_risk",
+            "occluder",
+            "walk_point",
+            "ok"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "message": {
+          "title": "Message",
+          "type": "string"
+        },
+        "severity": {
+          "enum": [
+            "info",
+            "warning",
+            "critical"
+          ],
+          "title": "Severity",
+          "type": "string"
+        },
+        "target_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Target Ids",
+          "type": "array"
+        },
+        "estimated_gain_m2": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Estimated Gain M2"
+        }
+      },
+      "required": [
+        "kind",
+        "message",
+        "severity"
+      ],
+      "title": "Recommendation",
+      "type": "object"
+    },
+    "Room25D": {
+      "additionalProperties": false,
+      "properties": {
+        "version": {
+          "const": "1.0",
+          "default": "1.0",
+          "title": "Version",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "units": {
+          "const": "m",
+          "default": "m",
+          "title": "Units",
+          "type": "string"
+        },
+        "boundary": {
+          "items": {
+            "maxItems": 2,
+            "minItems": 2,
+            "type": "array",
+            "items": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              }
+            ]
+          },
+          "maxItems": 1000,
+          "minItems": 3,
+          "title": "Boundary",
+          "type": "array"
+        },
+        "objects": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/RoomObject"
+          },
+          "maxItems": 5000,
+          "title": "Objects",
+          "type": "array"
+        },
+        "people": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Person"
+          },
+          "maxItems": 2000,
+          "title": "People",
+          "type": "array"
+        },
+        "observers": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Observer"
+          },
+          "maxItems": 50,
+          "title": "Observers",
+          "type": "array"
+        },
+        "analysis_config": {
+          "$ref": "#/$defs/AnalysisConfig",
+          "default": {
+            "grid_resolution": 0.1,
+            "target_height": 0.75,
+            "visible_threshold": 0.5
+          }
+        }
+      },
+      "required": [
+        "name",
+        "boundary"
+      ],
+      "title": "Room25D",
+      "type": "object"
+    },
+    "RoomObject": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "student_desk",
+            "chair",
+            "teacher_desk",
+            "whiteboard",
+            "wall",
+            "column",
+            "door",
+            "window",
+            "shelf",
+            "other"
+          ],
+          "title": "Type",
+          "type": "string"
+        },
+        "footprint": {
+          "items": {
+            "maxItems": 2,
+            "minItems": 2,
+            "type": "array",
+            "items": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              }
+            ]
+          },
+          "minItems": 3,
+          "title": "Footprint",
+          "type": "array"
+        },
+        "z_min": {
+          "default": 0.0,
+          "minimum": 0,
+          "title": "Z Min",
+          "type": "number"
+        },
+        "z_max": {
+          "exclusiveMinimum": 0,
+          "title": "Z Max",
+          "type": "number"
+        },
+        "blocks_vision": {
+          "default": true,
+          "title": "Blocks Vision",
+          "type": "boolean"
+        },
+        "seat_slot": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SeatSlot"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "confidence": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Confidence"
+        }
+      },
+      "required": [
+        "id",
+        "type",
+        "footprint",
+        "z_max"
+      ],
+      "title": "RoomObject",
+      "type": "object"
+    },
+    "SeatSlot": {
+      "additionalProperties": false,
+      "description": "Dónde se sienta un alumno en una silla.",
+      "properties": {
+        "position": {
+          "maxItems": 2,
+          "minItems": 2,
+          "title": "Position",
+          "type": "array",
+          "items": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ]
+        },
+        "facing_deg": {
+          "default": 90.0,
+          "title": "Facing Deg",
+          "type": "number"
+        }
+      },
+      "required": [
+        "position"
+      ],
+      "title": "SeatSlot",
+      "type": "object"
+    },
+    "StudentVisibility": {
+      "properties": {
+        "person_id": {
+          "title": "Person Id",
+          "type": "string"
+        },
+        "desk_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Desk Id"
+        },
+        "visible_fraction": {
+          "title": "Visible Fraction",
+          "type": "number"
+        },
+        "occluded_by": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Occluded By",
+          "type": "array"
+        }
+      },
+      "required": [
+        "person_id",
+        "desk_id",
+        "visible_fraction",
+        "occluded_by"
+      ],
+      "title": "StudentVisibility",
+      "type": "object"
+    },
+    "Summary": {
+      "properties": {
+        "total_area_m2": {
+          "title": "Total Area M2",
+          "type": "number"
+        },
+        "unsupervised_area_m2": {
+          "title": "Unsupervised Area M2",
+          "type": "number"
+        },
+        "unsupervised_fraction": {
+          "title": "Unsupervised Fraction",
+          "type": "number"
+        },
+        "students_at_risk": {
+          "title": "Students At Risk",
+          "type": "integer"
+        },
+        "compute_ms": {
+          "title": "Compute Ms",
+          "type": "number"
+        }
+      },
+      "required": [
+        "total_area_m2",
+        "unsupervised_area_m2",
+        "unsupervised_fraction",
+        "students_at_risk",
+        "compute_ms"
+      ],
+      "title": "Summary",
+      "type": "object"
+    },
+    "Variant": {
+      "properties": {
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "changes": {
+          "items": {
+            "$ref": "#/$defs/Change"
+          },
+          "title": "Changes",
+          "type": "array"
+        },
+        "room": {
+          "$ref": "#/$defs/Room25D"
+        },
+        "summary": {
+          "$ref": "#/$defs/Summary"
+        },
+        "delta_unsupervised_m2": {
+          "title": "Delta Unsupervised M2",
+          "type": "number"
+        },
+        "delta_unsupervised_fraction": {
+          "title": "Delta Unsupervised Fraction",
+          "type": "number"
+        },
+        "delta_students_at_risk": {
+          "title": "Delta Students At Risk",
+          "type": "integer"
+        },
+        "explanation": {
+          "title": "Explanation",
+          "type": "string"
+        }
+      },
+      "required": [
+        "description",
+        "changes",
+        "room",
+        "summary",
+        "delta_unsupervised_m2",
+        "delta_unsupervised_fraction",
+        "delta_students_at_risk",
+        "explanation"
+      ],
+      "title": "Variant",
+      "type": "object"
+    },
+    "VisibilityGrid": {
+      "description": "Grilla de visibilidad combinada [0..1]. values[row][col]; row 0 = y más baja.\n\nEl centro de la celda (row, col) es origin + resolution * (col + 0.5, row + 0.5).\nNone = celda fuera del contorno del salón.",
+      "properties": {
+        "origin": {
+          "maxItems": 2,
+          "minItems": 2,
+          "title": "Origin",
+          "type": "array",
+          "items": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ]
+        },
+        "resolution": {
+          "title": "Resolution",
+          "type": "number"
+        },
+        "cols": {
+          "title": "Cols",
+          "type": "integer"
+        },
+        "rows": {
+          "title": "Rows",
+          "type": "integer"
+        },
+        "values": {
+          "items": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": "array"
+          },
+          "title": "Values",
+          "type": "array"
+        }
+      },
+      "required": [
+        "origin",
+        "resolution",
+        "cols",
+        "rows",
+        "values"
+      ],
+      "title": "VisibilityGrid",
+      "type": "object"
+    }
+  }
+}
