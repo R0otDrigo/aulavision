@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Fuentes de interfaz habituales antes de system-ui: en Linux system-ui suele caer en Nimbus Sans. */
+@theme {
+  --font-sans: Inter, "Segoe UI", Roboto, "Adwaita Sans", "Helvetica Neue", "Noto Sans", Arial, sans-serif;
+}
