@@ -1,0 +1,1180 @@
+{
+  "version": "1.0",
+  "name": "Aula en U",
+  "units": "m",
+  "boundary": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      8.0,
+      0.0
+    ],
+    [
+      8.0,
+      6.0
+    ],
+    [
+      0.0,
+      6.0
+    ]
+  ],
+  "objects": [
+    {
+      "id": "desk_01",
+      "type": "student_desk",
+      "footprint": [
+        [
+          0.7,
+          1.7
+        ],
+        [
+          1.15,
+          1.7
+        ],
+        [
+          1.15,
+          2.3
+        ],
+        [
+          0.7,
+          2.3
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.75,
+      "blocks_vision": true,
+      "seat_slot": null,
+      "confidence": null
+    },
+    {
+      "id": "chair_01",
+      "type": "chair",
+      "footprint": [
+        [
+          0.25,
+          1.8
+        ],
+        [
+          0.65,
+          1.8
+        ],
+        [
+          0.65,
+          2.2
+        ],
+        [
+          0.25,
+          2.2
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.85,
+      "blocks_vision": true,
+      "seat_slot": {
+        "position": [
+          0.45,
+          2.0
+        ],
+        "facing_deg": 0.0
+      },
+      "confidence": null
+    },
+    {
+      "id": "desk_02",
+      "type": "student_desk",
+      "footprint": [
+        [
+          6.85,
+          1.7
+        ],
+        [
+          7.3,
+          1.7
+        ],
+        [
+          7.3,
+          2.3
+        ],
+        [
+          6.85,
+          2.3
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.75,
+      "blocks_vision": true,
+      "seat_slot": null,
+      "confidence": null
+    },
+    {
+      "id": "chair_02",
+      "type": "chair",
+      "footprint": [
+        [
+          7.35,
+          1.8
+        ],
+        [
+          7.75,
+          1.8
+        ],
+        [
+          7.75,
+          2.2
+        ],
+        [
+          7.35,
+          2.2
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.85,
+      "blocks_vision": true,
+      "seat_slot": {
+        "position": [
+          7.55,
+          2.0
+        ],
+        "facing_deg": 180.0
+      },
+      "confidence": null
+    },
+    {
+      "id": "desk_03",
+      "type": "student_desk",
+      "footprint": [
+        [
+          0.7,
+          2.45
+        ],
+        [
+          1.15,
+          2.45
+        ],
+        [
+          1.15,
+          3.05
+        ],
+        [
+          0.7,
+          3.05
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.75,
+      "blocks_vision": true,
+      "seat_slot": null,
+      "confidence": null
+    },
+    {
+      "id": "chair_03",
+      "type": "chair",
+      "footprint": [
+        [
+          0.25,
+          2.55
+        ],
+        [
+          0.65,
+          2.55
+        ],
+        [
+          0.65,
+          2.95
+        ],
+        [
+          0.25,
+          2.95
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.85,
+      "blocks_vision": true,
+      "seat_slot": {
+        "position": [
+          0.45,
+          2.75
+        ],
+        "facing_deg": 0.0
+      },
+      "confidence": null
+    },
+    {
+      "id": "desk_04",
+      "type": "student_desk",
+      "footprint": [
+        [
+          6.85,
+          2.45
+        ],
+        [
+          7.3,
+          2.45
+        ],
+        [
+          7.3,
+          3.05
+        ],
+        [
+          6.85,
+          3.05
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.75,
+      "blocks_vision": true,
+      "seat_slot": null,
+      "confidence": null
+    },
+    {
+      "id": "chair_04",
+      "type": "chair",
+      "footprint": [
+        [
+          7.35,
+          2.55
+        ],
+        [
+          7.75,
+          2.55
+        ],
+        [
+          7.75,
+          2.95
+        ],
+        [
+          7.35,
+          2.95
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.85,
+      "blocks_vision": true,
+      "seat_slot": {
+        "position": [
+          7.55,
+          2.75
+        ],
+        "facing_deg": 180.0
+      },
+      "confidence": null
+    },
+    {
+      "id": "desk_05",
+      "type": "student_desk",
+      "footprint": [
+        [
+          0.7,
+          3.2
+        ],
+        [
+          1.15,
+          3.2
+        ],
+        [
+          1.15,
+          3.8
+        ],
+        [
+          0.7,
+          3.8
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.75,
+      "blocks_vision": true,
+      "seat_slot": null,
+      "confidence": null
+    },
+    {
+      "id": "chair_05",
+      "type": "chair",
+      "footprint": [
+        [
+          0.25,
+          3.3
+        ],
+        [
+          0.65,
+          3.3
+        ],
+        [
+          0.65,
+          3.7
+        ],
+        [
+          0.25,
+          3.7
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.85,
+      "blocks_vision": true,
+      "seat_slot": {
+        "position": [
+          0.45,
+          3.5
+        ],
+        "facing_deg": 0.0
+      },
+      "confidence": null
+    },
+    {
+      "id": "desk_06",
+      "type": "student_desk",
+      "footprint": [
+        [
+          6.85,
+          3.2
+        ],
+        [
+          7.3,
+          3.2
+        ],
+        [
+          7.3,
+          3.8
+        ],
+        [
+          6.85,
+          3.8
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.75,
+      "blocks_vision": true,
+      "seat_slot": null,
+      "confidence": null
+    },
+    {
+      "id": "chair_06",
+      "type": "chair",
+      "footprint": [
+        [
+          7.35,
+          3.3
+        ],
+        [
+          7.75,
+          3.3
+        ],
+        [
+          7.75,
+          3.7
+        ],
+        [
+          7.35,
+          3.7
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.85,
+      "blocks_vision": true,
+      "seat_slot": {
+        "position": [
+          7.55,
+          3.5
+        ],
+        "facing_deg": 180.0
+      },
+      "confidence": null
+    },
+    {
+      "id": "desk_07",
+      "type": "student_desk",
+      "footprint": [
+        [
+          0.7,
+          3.95
+        ],
+        [
+          1.15,
+          3.95
+        ],
+        [
+          1.15,
+          4.55
+        ],
+        [
+          0.7,
+          4.55
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.75,
+      "blocks_vision": true,
+      "seat_slot": null,
+      "confidence": null
+    },
+    {
+      "id": "chair_07",
+      "type": "chair",
+      "footprint": [
+        [
+          0.25,
+          4.05
+        ],
+        [
+          0.65,
+          4.05
+        ],
+        [
+          0.65,
+          4.45
+        ],
+        [
+          0.25,
+          4.45
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.85,
+      "blocks_vision": true,
+      "seat_slot": {
+        "position": [
+          0.45,
+          4.25
+        ],
+        "facing_deg": 0.0
+      },
+      "confidence": null
+    },
+    {
+      "id": "desk_08",
+      "type": "student_desk",
+      "footprint": [
+        [
+          6.85,
+          3.95
+        ],
+        [
+          7.3,
+          3.95
+        ],
+        [
+          7.3,
+          4.55
+        ],
+        [
+          6.85,
+          4.55
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.75,
+      "blocks_vision": true,
+      "seat_slot": null,
+      "confidence": null
+    },
+    {
+      "id": "chair_08",
+      "type": "chair",
+      "footprint": [
+        [
+          7.35,
+          4.05
+        ],
+        [
+          7.75,
+          4.05
+        ],
+        [
+          7.75,
+          4.45
+        ],
+        [
+          7.35,
+          4.45
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.85,
+      "blocks_vision": true,
+      "seat_slot": {
+        "position": [
+          7.55,
+          4.25
+        ],
+        "facing_deg": 180.0
+      },
+      "confidence": null
+    },
+    {
+      "id": "desk_09",
+      "type": "student_desk",
+      "footprint": [
+        [
+          1.6,
+          4.85
+        ],
+        [
+          2.2,
+          4.85
+        ],
+        [
+          2.2,
+          5.3
+        ],
+        [
+          1.6,
+          5.3
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.75,
+      "blocks_vision": true,
+      "seat_slot": null,
+      "confidence": null
+    },
+    {
+      "id": "chair_09",
+      "type": "chair",
+      "footprint": [
+        [
+          1.7,
+          5.32
+        ],
+        [
+          2.1,
+          5.32
+        ],
+        [
+          2.1,
+          5.72
+        ],
+        [
+          1.7,
+          5.72
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.85,
+      "blocks_vision": true,
+      "seat_slot": {
+        "position": [
+          1.9,
+          5.52
+        ],
+        "facing_deg": 270.0
+      },
+      "confidence": null
+    },
+    {
+      "id": "desk_10",
+      "type": "student_desk",
+      "footprint": [
+        [
+          2.3,
+          4.85
+        ],
+        [
+          2.9,
+          4.85
+        ],
+        [
+          2.9,
+          5.3
+        ],
+        [
+          2.3,
+          5.3
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.75,
+      "blocks_vision": true,
+      "seat_slot": null,
+      "confidence": null
+    },
+    {
+      "id": "chair_10",
+      "type": "chair",
+      "footprint": [
+        [
+          2.4,
+          5.32
+        ],
+        [
+          2.8,
+          5.32
+        ],
+        [
+          2.8,
+          5.72
+        ],
+        [
+          2.4,
+          5.72
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.85,
+      "blocks_vision": true,
+      "seat_slot": {
+        "position": [
+          2.6,
+          5.52
+        ],
+        "facing_deg": 270.0
+      },
+      "confidence": null
+    },
+    {
+      "id": "desk_11",
+      "type": "student_desk",
+      "footprint": [
+        [
+          3.0,
+          4.85
+        ],
+        [
+          3.6,
+          4.85
+        ],
+        [
+          3.6,
+          5.3
+        ],
+        [
+          3.0,
+          5.3
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.75,
+      "blocks_vision": true,
+      "seat_slot": null,
+      "confidence": null
+    },
+    {
+      "id": "chair_11",
+      "type": "chair",
+      "footprint": [
+        [
+          3.1,
+          5.32
+        ],
+        [
+          3.5,
+          5.32
+        ],
+        [
+          3.5,
+          5.72
+        ],
+        [
+          3.1,
+          5.72
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.85,
+      "blocks_vision": true,
+      "seat_slot": {
+        "position": [
+          3.3,
+          5.52
+        ],
+        "facing_deg": 270.0
+      },
+      "confidence": null
+    },
+    {
+      "id": "desk_12",
+      "type": "student_desk",
+      "footprint": [
+        [
+          3.7,
+          4.85
+        ],
+        [
+          4.3,
+          4.85
+        ],
+        [
+          4.3,
+          5.3
+        ],
+        [
+          3.7,
+          5.3
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.75,
+      "blocks_vision": true,
+      "seat_slot": null,
+      "confidence": null
+    },
+    {
+      "id": "chair_12",
+      "type": "chair",
+      "footprint": [
+        [
+          3.8,
+          5.32
+        ],
+        [
+          4.2,
+          5.32
+        ],
+        [
+          4.2,
+          5.72
+        ],
+        [
+          3.8,
+          5.72
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.85,
+      "blocks_vision": true,
+      "seat_slot": {
+        "position": [
+          4.0,
+          5.52
+        ],
+        "facing_deg": 270.0
+      },
+      "confidence": null
+    },
+    {
+      "id": "desk_13",
+      "type": "student_desk",
+      "footprint": [
+        [
+          4.4,
+          4.85
+        ],
+        [
+          5.0,
+          4.85
+        ],
+        [
+          5.0,
+          5.3
+        ],
+        [
+          4.4,
+          5.3
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.75,
+      "blocks_vision": true,
+      "seat_slot": null,
+      "confidence": null
+    },
+    {
+      "id": "chair_13",
+      "type": "chair",
+      "footprint": [
+        [
+          4.5,
+          5.32
+        ],
+        [
+          4.9,
+          5.32
+        ],
+        [
+          4.9,
+          5.72
+        ],
+        [
+          4.5,
+          5.72
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.85,
+      "blocks_vision": true,
+      "seat_slot": {
+        "position": [
+          4.7,
+          5.52
+        ],
+        "facing_deg": 270.0
+      },
+      "confidence": null
+    },
+    {
+      "id": "desk_14",
+      "type": "student_desk",
+      "footprint": [
+        [
+          5.1,
+          4.85
+        ],
+        [
+          5.7,
+          4.85
+        ],
+        [
+          5.7,
+          5.3
+        ],
+        [
+          5.1,
+          5.3
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.75,
+      "blocks_vision": true,
+      "seat_slot": null,
+      "confidence": null
+    },
+    {
+      "id": "chair_14",
+      "type": "chair",
+      "footprint": [
+        [
+          5.2,
+          5.32
+        ],
+        [
+          5.6,
+          5.32
+        ],
+        [
+          5.6,
+          5.72
+        ],
+        [
+          5.2,
+          5.72
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.85,
+      "blocks_vision": true,
+      "seat_slot": {
+        "position": [
+          5.4,
+          5.52
+        ],
+        "facing_deg": 270.0
+      },
+      "confidence": null
+    },
+    {
+      "id": "desk_15",
+      "type": "student_desk",
+      "footprint": [
+        [
+          5.8,
+          4.85
+        ],
+        [
+          6.4,
+          4.85
+        ],
+        [
+          6.4,
+          5.3
+        ],
+        [
+          5.8,
+          5.3
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.75,
+      "blocks_vision": true,
+      "seat_slot": null,
+      "confidence": null
+    },
+    {
+      "id": "chair_15",
+      "type": "chair",
+      "footprint": [
+        [
+          5.9,
+          5.32
+        ],
+        [
+          6.3,
+          5.32
+        ],
+        [
+          6.3,
+          5.72
+        ],
+        [
+          5.9,
+          5.72
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.85,
+      "blocks_vision": true,
+      "seat_slot": {
+        "position": [
+          6.1,
+          5.52
+        ],
+        "facing_deg": 270.0
+      },
+      "confidence": null
+    },
+    {
+      "id": "whiteboard",
+      "type": "whiteboard",
+      "footprint": [
+        [
+          2.0,
+          0.0
+        ],
+        [
+          6.0,
+          0.0
+        ],
+        [
+          6.0,
+          0.05
+        ],
+        [
+          2.0,
+          0.05
+        ]
+      ],
+      "z_min": 0.9,
+      "z_max": 2.1,
+      "blocks_vision": true,
+      "seat_slot": null,
+      "confidence": null
+    },
+    {
+      "id": "teacher_desk",
+      "type": "teacher_desk",
+      "footprint": [
+        [
+          5.5,
+          0.3
+        ],
+        [
+          6.9,
+          0.3
+        ],
+        [
+          6.9,
+          0.9
+        ],
+        [
+          5.5,
+          0.9
+        ]
+      ],
+      "z_min": 0.0,
+      "z_max": 0.76,
+      "blocks_vision": true,
+      "seat_slot": null,
+      "confidence": null
+    }
+  ],
+  "people": [
+    {
+      "id": "st_01",
+      "role": "student",
+      "position": [
+        0.45,
+        2.0
+      ],
+      "seat_id": "chair_01",
+      "posture": "seated",
+      "radius": 0.23,
+      "height": 1.25
+    },
+    {
+      "id": "st_02",
+      "role": "student",
+      "position": [
+        7.55,
+        2.0
+      ],
+      "seat_id": "chair_02",
+      "posture": "seated",
+      "radius": 0.23,
+      "height": 1.25
+    },
+    {
+      "id": "st_03",
+      "role": "student",
+      "position": [
+        0.45,
+        2.75
+      ],
+      "seat_id": "chair_03",
+      "posture": "seated",
+      "radius": 0.23,
+      "height": 1.25
+    },
+    {
+      "id": "st_04",
+      "role": "student",
+      "position": [
+        7.55,
+        2.75
+      ],
+      "seat_id": "chair_04",
+      "posture": "seated",
+      "radius": 0.23,
+      "height": 1.25
+    },
+    {
+      "id": "st_05",
+      "role": "student",
+      "position": [
+        0.45,
+        3.5
+      ],
+      "seat_id": "chair_05",
+      "posture": "seated",
+      "radius": 0.23,
+      "height": 1.25
+    },
+    {
+      "id": "st_06",
+      "role": "student",
+      "position": [
+        7.55,
+        3.5
+      ],
+      "seat_id": "chair_06",
+      "posture": "seated",
+      "radius": 0.23,
+      "height": 1.25
+    },
+    {
+      "id": "st_07",
+      "role": "student",
+      "position": [
+        0.45,
+        4.25
+      ],
+      "seat_id": "chair_07",
+      "posture": "seated",
+      "radius": 0.23,
+      "height": 1.25
+    },
+    {
+      "id": "st_08",
+      "role": "student",
+      "position": [
+        7.55,
+        4.25
+      ],
+      "seat_id": "chair_08",
+      "posture": "seated",
+      "radius": 0.23,
+      "height": 1.25
+    },
+    {
+      "id": "st_09",
+      "role": "student",
+      "position": [
+        1.9,
+        5.52
+      ],
+      "seat_id": "chair_09",
+      "posture": "seated",
+      "radius": 0.23,
+      "height": 1.25
+    },
+    {
+      "id": "st_10",
+      "role": "student",
+      "position": [
+        2.6,
+        5.52
+      ],
+      "seat_id": "chair_10",
+      "posture": "seated",
+      "radius": 0.23,
+      "height": 1.25
+    },
+    {
+      "id": "st_11",
+      "role": "student",
+      "position": [
+        3.3,
+        5.52
+      ],
+      "seat_id": "chair_11",
+      "posture": "seated",
+      "radius": 0.23,
+      "height": 1.25
+    },
+    {
+      "id": "st_12",
+      "role": "student",
+      "position": [
+        4.0,
+        5.52
+      ],
+      "seat_id": "chair_12",
+      "posture": "seated",
+      "radius": 0.23,
+      "height": 1.25
+    },
+    {
+      "id": "st_13",
+      "role": "student",
+      "position": [
+        4.7,
+        5.52
+      ],
+      "seat_id": "chair_13",
+      "posture": "seated",
+      "radius": 0.23,
+      "height": 1.25
+    },
+    {
+      "id": "st_14",
+      "role": "student",
+      "position": [
+        5.4,
+        5.52
+      ],
+      "seat_id": "chair_14",
+      "posture": "seated",
+      "radius": 0.23,
+      "height": 1.25
+    },
+    {
+      "id": "st_15",
+      "role": "student",
+      "position": [
+        6.1,
+        5.52
+      ],
+      "seat_id": "chair_15",
+      "posture": "seated",
+      "radius": 0.23,
+      "height": 1.25
+    }
+  ],
+  "observers": [
+    {
+      "id": "teacher_front",
+      "position": [
+        4.0,
+        1.0
+      ],
+      "eye_height": 1.65,
+      "facing_deg": 90.0,
+      "fov_deg": 120.0,
+      "max_distance": 15.0,
+      "time_weight": 1.0
+    }
+  ],
+  "analysis_config": {
+    "grid_resolution": 0.1,
+    "target_height": 0.75,
+    "visible_threshold": 0.5
+  }
+}
