@@ -1,0 +1,1710 @@
+{
+  "identifier": "616499C9-E25A-7605-AEC6-F0245BD86D40",
+  "version": 2,
+  "story": 0,
+  "walls": [
+    {
+      "identifier": "6513270E-269E-0D37-F2A7-4DE452E6B438",
+      "parentIdentifier": null,
+      "category": {
+        "wall": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        8.0,
+        3.0,
+        0.0
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        3.464102,
+        0.1,
+        -2.0,
+        1.0
+      ],
+      "completedEdges": [],
+      "polygonCorners": [],
+      "curve": null,
+      "story": 0
+    },
+    {
+      "identifier": "D23F0824-128B-2F33-0C5C-7FD0A6A3A450",
+      "parentIdentifier": null,
+      "category": {
+        "wall": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        6.0,
+        3.0,
+        0.0
+      ],
+      "transform": [
+        -0.5,
+        0.0,
+        -0.866025,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        5.428203,
+        0.1,
+        -6.598076,
+        1.0
+      ],
+      "completedEdges": [],
+      "polygonCorners": [],
+      "curve": null,
+      "story": 0
+    },
+    {
+      "identifier": "9531985D-5D9D-C9F8-1818-E811892F902B",
+      "parentIdentifier": null,
+      "category": {
+        "wall": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        8.0,
+        3.0,
+        0.0
+      ],
+      "transform": [
+        -0.866025,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.5,
+        0.0,
+        -0.866025,
+        0.0,
+        0.464102,
+        0.1,
+        -7.196152,
+        1.0
+      ],
+      "completedEdges": [],
+      "polygonCorners": [],
+      "curve": null,
+      "story": 0
+    },
+    {
+      "identifier": "36F675CC-81E7-4EF5-E8E2-5D940ED90475",
+      "parentIdentifier": null,
+      "category": {
+        "wall": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        6.0,
+        3.0,
+        0.0
+      ],
+      "transform": [
+        0.5,
+        0.0,
+        0.866025,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.866025,
+        0.0,
+        0.5,
+        0.0,
+        -1.5,
+        0.1,
+        -2.598076,
+        1.0
+      ],
+      "completedEdges": [],
+      "polygonCorners": [],
+      "curve": null,
+      "story": 0
+    }
+  ],
+  "doors": [
+    {
+      "identifier": "6B0D549B-6F03-675A-1600-A35A099950D8",
+      "parentIdentifier": null,
+      "category": {
+        "door": {
+          "isOpen": false
+        }
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.9,
+        2.1,
+        0.0
+      ],
+      "transform": [
+        -0.866025,
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.5,
+        0.0,
+        -0.866025,
+        0.0,
+        3.451889,
+        -0.35,
+        -8.921152,
+        1.0
+      ],
+      "completedEdges": [],
+      "polygonCorners": [],
+      "curve": null,
+      "story": 0
+    }
+  ],
+  "windows": [
+    {
+      "identifier": "8D116ECE-1738-F7D9-3D9C-172411E20B8F",
+      "parentIdentifier": null,
+      "category": {
+        "window": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        2.0,
+        1.2,
+        0.0
+      ],
+      "transform": [
+        0.5,
+        0.0,
+        0.866025,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -0.866025,
+        0.0,
+        0.5,
+        0.0,
+        -1.5,
+        0.2,
+        -2.598076,
+        1.0
+      ],
+      "completedEdges": [],
+      "polygonCorners": [],
+      "curve": null,
+      "story": 0
+    }
+  ],
+  "openings": [],
+  "objects": [
+    {
+      "identifier": "90C192CF-D3AC-94AF-0F21-DDB66CAD4A26",
+      "parentIdentifier": null,
+      "category": {
+        "table": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        1.4,
+        0.76,
+        0.7
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        5.254165,
+        -1.02,
+        -3.899519,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "A170B338-3926-3059-F28C-105D1FB17C23",
+      "parentIdentifier": null,
+      "category": {
+        "storage": {}
+      },
+      "confidence": {
+        "medium": {}
+      },
+      "dimensions": [
+        0.4,
+        1.8,
+        1.0
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        -2.376795,
+        -0.5,
+        -4.51673,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "0FD630F1-F29D-0DA9-953F-48F1A09F76B5",
+      "parentIdentifier": null,
+      "category": {
+        "table": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.6,
+        0.75,
+        0.45
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        0.12673,
+        -1.025,
+        -2.180496,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "0CB1E29C-658C-DA14-95E6-0AF593BD04CF",
+      "parentIdentifier": null,
+      "category": {
+        "chair": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.42,
+        0.88,
+        0.42
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        -0.13077,
+        -0.96,
+        -2.626499,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "8E81973E-0BEC-D7B0-3898-D190F9EBDACC",
+      "parentIdentifier": null,
+      "category": {
+        "table": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.6,
+        0.75,
+        0.45
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        1.339166,
+        -1.025,
+        -2.880496,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "6B4CB242-4A23-D596-2217-BEADDBC496CB",
+      "parentIdentifier": null,
+      "category": {
+        "chair": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.42,
+        0.88,
+        0.42
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        1.081666,
+        -0.96,
+        -3.326499,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "92276658-1E27-A1C0-8A6A-63EC24EDE6A4",
+      "parentIdentifier": null,
+      "category": {
+        "table": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.6,
+        0.75,
+        0.45
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        2.551602,
+        -1.025,
+        -3.580496,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "AE97BA94-D0ED-A82F-8F6D-05584EF8AA38",
+      "parentIdentifier": null,
+      "category": {
+        "chair": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.42,
+        0.88,
+        0.42
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        2.294102,
+        -0.96,
+        -4.026499,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "923A7369-94E3-BF91-1A61-DBE22E44158B",
+      "parentIdentifier": null,
+      "category": {
+        "table": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.6,
+        0.75,
+        0.45
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        3.764037,
+        -1.025,
+        -4.280496,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "18F135D2-5F55-7203-3018-50C5A38FD547",
+      "parentIdentifier": null,
+      "category": {
+        "chair": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.42,
+        0.88,
+        0.42
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        3.506537,
+        -0.96,
+        -4.726499,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "907A70C3-1012-F037-B64C-E4228C38FB29",
+      "parentIdentifier": null,
+      "category": {
+        "table": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.6,
+        0.75,
+        0.45
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        4.976473,
+        -1.025,
+        -4.980496,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "7F150524-34B9-B5DF-9E77-69B10F4205B4",
+      "parentIdentifier": null,
+      "category": {
+        "chair": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.42,
+        0.88,
+        0.42
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        4.718973,
+        -0.96,
+        -5.426499,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "C6F87718-6D76-B07E-881E-D162AE2EB154",
+      "parentIdentifier": null,
+      "category": {
+        "table": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.6,
+        0.75,
+        0.45
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        -0.42327,
+        -1.025,
+        -3.133124,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "EC66A787-95E7-61D1-7731-AF10506BF2EF",
+      "parentIdentifier": null,
+      "category": {
+        "chair": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.42,
+        0.88,
+        0.42
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        -0.68077,
+        -0.96,
+        -3.579127,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "3F98E277-4CBD-87AD-5C90-A9587403E430",
+      "parentIdentifier": null,
+      "category": {
+        "table": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.6,
+        0.75,
+        0.45
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        0.789166,
+        -1.025,
+        -3.833124,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "C7A2EA20-B2F1-4C94-2E05-319ACB5C7427",
+      "parentIdentifier": null,
+      "category": {
+        "chair": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.42,
+        0.88,
+        0.42
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        0.531666,
+        -0.96,
+        -4.279127,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "4CDD2055-930D-6EAF-14F4-733F3E7D1BFB",
+      "parentIdentifier": null,
+      "category": {
+        "table": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.6,
+        0.75,
+        0.45
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        2.001602,
+        -1.025,
+        -4.533124,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "57EE05CD-E009-02C7-7EBF-F20686734721",
+      "parentIdentifier": null,
+      "category": {
+        "chair": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.42,
+        0.88,
+        0.42
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        1.744102,
+        -0.96,
+        -4.979127,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "9BE4BCFC-49B6-4A08-72E6-CC3ABABCED20",
+      "parentIdentifier": null,
+      "category": {
+        "table": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.6,
+        0.75,
+        0.45
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        3.214037,
+        -1.025,
+        -5.233124,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "830E07BC-1E39-8F10-12BD-4ACEFAECBD38",
+      "parentIdentifier": null,
+      "category": {
+        "chair": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.42,
+        0.88,
+        0.42
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        2.956537,
+        -0.96,
+        -5.679127,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "5790F82E-C1D3-FCFF-2A3A-F4D46B0A18E8",
+      "parentIdentifier": null,
+      "category": {
+        "table": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.6,
+        0.75,
+        0.45
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        4.426473,
+        -1.025,
+        -5.933124,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "6BF46C69-7D2C-AF82-EEEA-CBE226E87555",
+      "parentIdentifier": null,
+      "category": {
+        "chair": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.42,
+        0.88,
+        0.42
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        4.168973,
+        -0.96,
+        -6.379127,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "13DEEF86-AB10-31D0-F646-E1F40A097C97",
+      "parentIdentifier": null,
+      "category": {
+        "table": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.6,
+        0.75,
+        0.45
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        -0.97327,
+        -1.025,
+        -4.085752,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "CA02135E-92B1-D3F2-8EDE-0D7AC3BAEA9E",
+      "parentIdentifier": null,
+      "category": {
+        "chair": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.42,
+        0.88,
+        0.42
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        -1.23077,
+        -0.96,
+        -4.531755,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "57124242-5051-C1CC-D17F-9ACAE01F5057",
+      "parentIdentifier": null,
+      "category": {
+        "table": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.6,
+        0.75,
+        0.45
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        0.239166,
+        -1.025,
+        -4.785752,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "7F26144B-9828-9FCD-59A5-4A7BB1FEE08F",
+      "parentIdentifier": null,
+      "category": {
+        "chair": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.42,
+        0.88,
+        0.42
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        -0.018334,
+        -0.96,
+        -5.231755,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "119A72D1-74C9-DF6A-CC01-1CDD9474031B",
+      "parentIdentifier": null,
+      "category": {
+        "table": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.6,
+        0.75,
+        0.45
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        1.451602,
+        -1.025,
+        -5.485752,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "451ABD81-F1D6-9ED6-17F5-E837D70820FE",
+      "parentIdentifier": null,
+      "category": {
+        "chair": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.42,
+        0.88,
+        0.42
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        1.194102,
+        -0.96,
+        -5.931755,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "10A3D6B2-AA05-E11A-B271-5945795E8229",
+      "parentIdentifier": null,
+      "category": {
+        "table": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.6,
+        0.75,
+        0.45
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        2.664037,
+        -1.025,
+        -6.185752,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "4F426DCB-B394-FB36-BB2D-420F0F88080B",
+      "parentIdentifier": null,
+      "category": {
+        "chair": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.42,
+        0.88,
+        0.42
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        2.406537,
+        -0.96,
+        -6.631755,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "AE658F33-FE3B-890B-93F4-48B3A5AA3C81",
+      "parentIdentifier": null,
+      "category": {
+        "table": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.6,
+        0.75,
+        0.45
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        3.876473,
+        -1.025,
+        -6.885752,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "B774EB52-48DB-40AF-7215-8370D269A9A5",
+      "parentIdentifier": null,
+      "category": {
+        "chair": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.42,
+        0.88,
+        0.42
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        3.618973,
+        -0.96,
+        -7.331755,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "58D5563D-AB2C-D31E-E315-128862C33A4F",
+      "parentIdentifier": null,
+      "category": {
+        "table": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.6,
+        0.75,
+        0.45
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        -1.52327,
+        -1.025,
+        -5.03838,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "5AFFB229-7631-A992-F0CE-583505C6AF07",
+      "parentIdentifier": null,
+      "category": {
+        "chair": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.42,
+        0.88,
+        0.42
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        -1.78077,
+        -0.96,
+        -5.484383,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "7E62AA0A-1DF9-FD78-9C65-39382B0537E6",
+      "parentIdentifier": null,
+      "category": {
+        "table": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.6,
+        0.75,
+        0.45
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        -0.310834,
+        -1.025,
+        -5.73838,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "49952399-C4AA-EAC1-37DC-76FB0F17A300",
+      "parentIdentifier": null,
+      "category": {
+        "chair": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.42,
+        0.88,
+        0.42
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        -0.568334,
+        -0.96,
+        -6.184383,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "65DC9F50-3F63-AF83-BD05-61E6211C70CF",
+      "parentIdentifier": null,
+      "category": {
+        "table": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.6,
+        0.75,
+        0.45
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        0.901602,
+        -1.025,
+        -6.43838,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "7F1B103C-DF15-82B0-EAB4-77D26415479C",
+      "parentIdentifier": null,
+      "category": {
+        "chair": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.42,
+        0.88,
+        0.42
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        0.644102,
+        -0.96,
+        -6.884383,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "66D22876-72FD-F202-2A96-FB1A14A0F9E7",
+      "parentIdentifier": null,
+      "category": {
+        "table": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.6,
+        0.75,
+        0.45
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        2.114037,
+        -1.025,
+        -7.13838,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "230D977E-E225-7159-4720-771F8CA81811",
+      "parentIdentifier": null,
+      "category": {
+        "chair": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.42,
+        0.88,
+        0.42
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        1.856537,
+        -0.96,
+        -7.584383,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "8CDB305F-DD2E-1609-6E36-AAB0D1BC52D9",
+      "parentIdentifier": null,
+      "category": {
+        "table": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.6,
+        0.75,
+        0.45
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        3.326473,
+        -1.025,
+        -7.83838,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    },
+    {
+      "identifier": "FC891B4A-6A50-DF4D-B4D6-6A3A47469A4D",
+      "parentIdentifier": null,
+      "category": {
+        "chair": {}
+      },
+      "confidence": {
+        "high": {}
+      },
+      "dimensions": [
+        0.42,
+        0.88,
+        0.42
+      ],
+      "transform": [
+        0.866025,
+        0.0,
+        -0.5,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.5,
+        -0.0,
+        0.866025,
+        0.0,
+        3.068973,
+        -0.96,
+        -8.284383,
+        1.0
+      ],
+      "attributes": {},
+      "story": 0
+    }
+  ],
+  "floors": [],
+  "sections": []
+}
